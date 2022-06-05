@@ -1,0 +1,1 @@
+![](https://github.com/criselrede/lap_org_customs/blob/71edecdd47f6be0b204168651e85b6d327089bdc/LP%20Logo_edited.jpg)
