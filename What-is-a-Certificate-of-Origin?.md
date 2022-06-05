@@ -3,7 +3,10 @@
 * Required by many treaty agreements for cross-border trade.
 * Is an important form because it can help determine whether certain goods are eligible for import, or whether goods are subject to duties.
 
-![](https://github.com/criselrede/lap_org_customs/blob/71edecdd47f6be0b204168651e85b6d327089bdc/CoO_KEY%20TAKEAWAYS.png)
+**KEY TAKEAWAYS**
 
-Kenton, W. (2021, May 29). "_Certificate of Origin (CO)_"<br />
-[https://www.investopedia.com/terms/c/certificate-of-origin.asp](https://www.investopedia.com/terms/c/certificate-of-origin.asp)
+* Records the country of origin that an imported good has come from.
+* Is often mandated by importing countries and included in trade agreements.
+* It is used to levy the appropriate import tax, if any apply.
+* Can exist either in paper or digital format
+* Must be approved by a customs authority. 
