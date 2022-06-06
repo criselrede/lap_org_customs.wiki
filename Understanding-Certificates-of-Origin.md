@@ -1,3 +1,3 @@
-Customs officials expect the CoO to be a separate document from the commercial invoice or packing list. Customs in these countries also expect it to be signed by the exporter, the signature notarized, and the document subsequently signed and stamped by a chamber of commerce.
+Customs authorities/ officials expect the CoO to be a separate document from the commercial invoice or packing list. Customs in these countries also expect it to be signed by the exporter, the signature notarized, and the document subsequently signed and stamped by a chamber of commerce.
 
 A [Certificate of Origin](https://github.com/criselrede/lap_org_customs/wiki/What-is-a-Certificate-of-Origin%3F) may also be required by the buyer in the documentary requirements stated within a letter of credit. The letter of credit may specify additional certifications or language within that must be noted in order for the certificate of origin to comply with the stated requirements.
