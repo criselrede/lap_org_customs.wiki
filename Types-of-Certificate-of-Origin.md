@@ -1,3 +1,5 @@
+<a href="https://github.com/criselrede/lap_org_customs/wiki">![](https://github.com/criselrede/lap_org_customs/blob/bbaee64f531e215a540adaef48d140240fc421ab/icon_home.png)</a>
+
 The two types of CoOs are **non-preferential** and **preferential**.
 
 Non-preferential CoOs, also known as "ordinary CoOs," indicates that the goods do not qualify for reduced tariffs or tariff-free treatment under trade arrangements between countries, while preferential COs declare that they do.
