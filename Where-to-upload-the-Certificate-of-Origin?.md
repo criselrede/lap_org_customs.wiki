@@ -5,7 +5,7 @@ Follow the instructions below for how to maintain the [online list](https://legg
 1. From the "SCS Contact" column, identify those items/ entries assigned to you.
 2. Click the "Open Item" link.
 
-![](https://github.com/criselrede/lap_org_customs/blob/82ad2c5899b1e95582f397560438d2552afb7616/CoO_01.jpg.jpg)
+![](https://github.com/criselrede/lap_org_customs/blob/82ad2c5899b1e95582f397560438d2552afb7616/CoO_01.jpg)
 
 3. Click "Add or remove attachments". 
 
