@@ -6,4 +6,4 @@ Is a document declaring in which country a commodity or good was manufactured, w
 * Is often mandated by importing countries and included in trade agreements.
 * It is used to levy the appropriate import tax, if any apply.
 * Can exist either in paper or digital format
-* Must be approved by a customs authority.
+* Must be approved by a [customs authority](https://github.com/criselrede/lap_org_customs/wiki/Understanding-Certificates-of-Origin).
