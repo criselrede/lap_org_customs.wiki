@@ -1,3 +1,19 @@
 Go to the [Certificate of Origin online list](https://leggettplatt-my.sharepoint.com/personal/crisel_rede_leggett_com/Lists/CoO/AllItems.aspx) and upload your CoOs.
 
-Below the work instructions on how to maintain the [online list](https://leggettplatt-my.sharepoint.com/personal/crisel_rede_leggett_com/Lists/CoO/AllItems.aspx).
+Follow the instructions below for how to maintain the [online list](https://leggettplatt-my.sharepoint.com/personal/crisel_rede_leggett_com/Lists/CoO/AllItems.aspx).
+
+***
+
+1. From the "SCS Contact" column, identify those items/ entries assigned to you.
+2. Click on the "Open Item" link.
+
+![](https://github.com/criselrede/lap_org_customs/blob/c45d928508764421947eb34699c23728f1893d82/CoO_01.jpg)
+
+3. Click on "Add or remove attachments". 
+
+![](https://github.com/criselrede/lap_org_customs/blob/c45d928508764421947eb34699c23728f1893d82/CoO_02.jpg)
+
+4. Select the file to be uploaded (PDF, DOC, etc.)
+5. Click the Open button for the file to upload. The item/ entry will be automatically saved.
+
+![](https://github.com/criselrede/lap_org_customs/blob/a5aa64f6e65ddf2b09638abaebcc65c71a4362c8/CoO_03.jpg)
