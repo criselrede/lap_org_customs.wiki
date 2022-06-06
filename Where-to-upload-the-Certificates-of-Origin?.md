@@ -1,8 +1,8 @@
 Go to the [Certificate of Origin online list](https://leggettplatt-my.sharepoint.com/personal/crisel_rede_leggett_com/Lists/CoO/AllItems.aspx) and upload your CoOs.
 
-Follow the instructions below for how to maintain the [online list](https://leggettplatt-my.sharepoint.com/personal/crisel_rede_leggett_com/Lists/CoO/AllItems.aspx).
-
 ***
+
+Follow the instructions below for how to maintain the [online list](https://leggettplatt-my.sharepoint.com/personal/crisel_rede_leggett_com/Lists/CoO/AllItems.aspx):
 
 1. From the "SCS Contact" column, identify those items/ entries assigned to you.
 2. Click on the "Open Item" link.
