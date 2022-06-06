@@ -7,3 +7,5 @@ Is a document declaring in which country a commodity or good was manufactured, w
 * It is used to levy the appropriate import tax, if any apply.
 * Can exist either in paper or digital format
 * Must be approved by a customs authority. 
+
+<a href="https://github.com/criselrede/lap_org_customs/wiki">![](https://github.com/criselrede/lap_org_customs/blob/bbaee64f531e215a540adaef48d140240fc421ab/icon_home.png)</a>
