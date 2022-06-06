@@ -2,5 +2,10 @@ Go to the [Certificate of Origin online list](https://leggettplatt-my.sharepoint
 
 Follow the instructions below to ask for feedback directly on the [online list](https://leggettplatt-my.sharepoint.com/personal/crisel_rede_leggett_com/Lists/CoO/AllItems.aspx) specific item/ entry:
 
-1. From the "SCS Contact" column, identify those items/ entries assigned to you.
-2. Click the "Open Item" link under the "Link to Item" column.
+1. Hover over the item/ entry for which you'd like to request feedback, select the "Add a comment" icon.
+
+![](https://github.com/criselrede/lap_org_customs/blob/fa1efcd1fbbda9f9ee3445a65c2269ae47df7074/CoO_04.jpg)
+
+2. In the "Comments" text field, add your comment/ question. If you'd like to get the attention of someone within your organization, use the **@mention** functionality to send an automated email.
+
+![](https://github.com/criselrede/lap_org_customs/blob/fa1efcd1fbbda9f9ee3445a65c2269ae47df7074/CoO_05.jpg)
