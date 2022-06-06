@@ -1,4 +1,4 @@
-<a href="https://github.com/criselrede/lap_org_customs/wiki">![](https://github.com/criselrede/lap_org_customs/blob/8efc11f46c684fadd9f1c8248d8c4c5196f63895/icon_home.png)</a>
+<a href="https://github.com/criselrede/lap_org_customs/wiki">![](https://github.com/criselrede/lap_org_customs/blob/8efc11f46c684fadd9f1c8248d8c4c5196f63895/icon_home.png)</a> [Home](https://github.com/criselrede/lap_org_customs/wiki)
 
 
 
