@@ -4,7 +4,7 @@
 * [Understanding Certificates of Origin](https://github.com/criselrede/lap_org_customs/wiki/Understanding-Certificates-of-Origin)
 * [Types of Certificate of Origin](https://github.com/criselrede/lap_org_customs/wiki/Types-of-Certificate-of-Origin)
 
-**Online list help**
+### Online list work instructions
 
 * [Where to upload the Certificates of Origin?](https://github.com/criselrede/lap_org_customs/wiki/Where-to-upload-the-Certificates-of-Origin%3F)
 
