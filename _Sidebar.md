@@ -1,8 +1,10 @@
-**Certificate of Origin related information**
+### Certificate of Origin related information
 
 * [What is a Certificate of Origin?](https://github.com/criselrede/lap_org_customs/wiki/What-is-a-Certificate-of-Origin%3F)
 * [Understanding Certificates of Origin](https://github.com/criselrede/lap_org_customs/wiki/Understanding-Certificates-of-Origin)
 * [Types of Certificate of Origin](https://github.com/criselrede/lap_org_customs/wiki/Types-of-Certificate-of-Origin)
 
 **Online list help**
+
+* [Where to upload the Certificates of Origin?](https://github.com/criselrede/lap_org_customs/wiki/Where-to-upload-the-Certificates-of-Origin%3F)
 
