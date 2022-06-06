@@ -1,1 +1,1 @@
-![](https://github.com/criselrede/lap_org_customs/blob/88625f53491edd32f97d54fd89c8385e52053c8a/LP%20Logo_edited_trans.jpg)
+![](https://github.com/criselrede/lap_org_customs/blob/3bd5c7f01095f39a0c8b80c2ee2b8db2deed4291/LP%20Logo_edited_trans.png)
