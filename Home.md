@@ -4,3 +4,4 @@
 * [Understanding Certificates of Origin](https://github.com/criselrede/lap_org_customs/wiki/Understanding-Certificates-of-Origin)
 * [Types of Certificate of Origin](https://github.com/criselrede/lap_org_customs/wiki/Types-of-Certificate-of-Origin)
 * [Where to upload the Certificate of Origin?](https://github.com/criselrede/lap_org_customs/wiki/Where-to-upload-the-Certificate-of-Origin%3F)
+* [How to ask for feedback about a Certificate of Origin?](https://github.com/criselrede/lap_org_customs/wiki/How-to-ask-for-feedback-about-a-Certificate-of-Origin%3F)
