@@ -1,4 +1,4 @@
-## Welcome to Leggett & Platt - Juarez MX, Customs' department wiki!
+# Welcome to Leggett & Platt - Juarez MX, Customs' department wiki!
 
 ### Certificate of Origin (CoO) relevant information
 
