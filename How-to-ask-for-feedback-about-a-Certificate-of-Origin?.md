@@ -1,4 +1,4 @@
-Go to the [Certificate of Origin online list](https://leggettplatt-my.sharepoint.com/personal/crisel_rede_leggett_com/Lists/CoO/AllItems.aspx) and follow the instructions below to ask for feedback about a specific item/ entry.
+Go to the [Certificate of Origin online list/ tool](https://leggettplatt-my.sharepoint.com/personal/crisel_rede_leggett_com/Lists/CoO/AllItems.aspx) and follow the instructions below to ask for feedback about a specific item/ entry.
 
 1. Hover over the item/ entry for which you'd like to request feedback, click the "Add a comment" icon. ![Add a comment](https://github.com/criselrede/lap_org_customs/blob/cef0d2693fed54b7611c50dbd69e46643efe2d3e/icon_AddComment.jpg)
 
