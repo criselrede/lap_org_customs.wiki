@@ -25,4 +25,6 @@ A [USMCA Certificate of Origin](https://github.com/criselrede/lap_org_customs/bl
 * Phone number
 * Email
 
+***
+
 ![](https://github.com/criselrede/lap_org_customs/blob/00170f25690b68610e3b6687f60dff0f7ec0f957/CoC_06.png)
