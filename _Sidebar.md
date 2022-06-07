@@ -1,1 +1,1 @@
-[Organizational Chart, Custom's Department](https://criselrede.github.io/lap_org_customs/)
+[Organizational Chart - Customs Department](https://criselrede.github.io/lap_org_customs/)
