@@ -10,5 +10,5 @@ There is no standardized [certificate of origin](https://github.com/criselrede/l
 * The exporter and importer
 * Country of origin 
 
-The exporter, with knowledge of the specific requirements of border control at the importing country, will document these details, get the CO notarized by a chamber of commerce, and submit the form with the shipment.
+The exporter, with knowledge of the specific requirements of border control at the importing country, will document these details, get the CoO notarized by a chamber of commerce, and submit the form with the shipment.
 
