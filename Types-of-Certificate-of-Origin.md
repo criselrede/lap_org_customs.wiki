@@ -12,3 +12,8 @@ There is no standardized [certificate of origin](https://github.com/criselrede/l
 
 The exporter, with knowledge of the specific requirements of border control at the importing country, will document these details, get the CoO notarized by a chamber of commerce, and submit the form with the shipment.
 
+For _Leggett & Platt's_ [Customs Department](https://criselrede.github.io/lap_org_customs/), the following types of CoOs are applicable:
+
+* [CoO United States Mexico Canada Agreement (USMCA)](https://github.com/criselrede/lap_org_customs/wiki/CoO---United-States-Mexico-Canada-Agreement-(USMCA))
+* CoO International (all other countries besides US, MX & CA)
+
