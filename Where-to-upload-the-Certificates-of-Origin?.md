@@ -9,7 +9,7 @@ Go to the [Certificate of Origin online list/ tool](https://leggettplatt-my.shar
 
 ![](https://github.com/criselrede/lap_org_customs/blob/c45d928508764421947eb34699c23728f1893d82/CoO_02.jpg)
 
-4. Select the file to upload (PDF [preferred format], DOCX, XLSX, etc.)
+4. Select the file to upload (PDF [[preferred format](https://github.com/criselrede/lap_org_customs/wiki/CoO---United-States-Mexico-Canada-Agreement-(USMCA))], DOCX, XLSX, etc.)
 5. Click the Open button to upload the file.
 
 ![](https://github.com/criselrede/lap_org_customs/blob/a5aa64f6e65ddf2b09638abaebcc65c71a4362c8/CoO_03.jpg)
